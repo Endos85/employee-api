@@ -1,0 +1,47 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+*.log
+
+# Virtuelle Umgebungen
+venv/
+env/
+ENV/
+.venv/
+
+# Bytecode Cache
+__pycache__/
+
+# VS Code / IDE Settings
+.vscode/
+.idea/
+
+# OS Dateien
+.DS_Store
+Thumbs.db
+
+# Test/Cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Docker
+*.pid
+*.seed
+*.bak
+*.swp
+*.tmp
+*.db
+
+# Jupyter (falls du mal testest)
+.ipynb_checkpoints/
+
+# Local Postman Collections (optional, wenn nicht im Repo gewollt)
+*.postman_collection.json
+*.postman_environment.json
